@@ -1,222 +1,240 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="./index.css" title="Foaie de stiluri">
-    <link rel="shortcut icon" href="global.png" type="image/x-icon">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-    <title>Website Agency</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Hromei - C++ Developer &amp; Design Verification Engineer</title>
+  <meta name="description" content="Gabriel Hromei, C++ Software Developer (5+ years) and ASIC Design Verification Engineer (6+ years) in Romania. VoIP SDKs, Qt/QML, Boost, SystemVerilog and UVM. Remote collaboration.">
+  <link rel="canonical" href="https://gabrielh90.github.io/">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Gabriel Hromei - C++ Developer &amp; Design Verification Engineer">
+  <meta property="og:description" content="C++ software and ASIC verification engineering. VoIP SDKs, real-time systems, SystemVerilog and UVM. Based in Romania, working remotely.">
+  <meta property="og:url" content="https://gabrielh90.github.io/">
+  <meta property="og:image" content="https://gabrielh90.github.io/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Gabriel Hromei - C++ Developer and ASIC Design Verification Engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gabriel Hromei - C++ Developer &amp; Design Verification Engineer">
+  <meta name="twitter:description" content="C++ software and ASIC verification engineering. Based in Romania, working remotely.">
+  <meta name="twitter:image" content="https://gabrielh90.github.io/social.jpg">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://gabrielh90.github.io/",
+    "dateModified": "2026-12-17",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://gabrielh90.github.io/#person",
+      "name": "Gabriel Hromei",
+      "url": "https://gabrielh90.github.io/",
+      "jobTitle": ["C++ Software Developer", "ASIC Design Verification Engineer"],
+      "description": "Engineer with 5+ years in C++ software development and 6+ years in ASIC design verification, based in Romania.",
+      "image": "https://gabrielh90.github.io/photo.jpg",
+      "sameAs": ["https://www.linkedin.com/in/gabrielhromei", "https://github.com/gabrielh90"],
+      "knowsAbout": ["C++", "C++17", "Qt", "QML", "Boost", "Multithreading", "VoIP", "SIP", "EUROCAE ED-137", "Audio processing", "SystemVerilog", "UVM", "ASIC design verification", "Functional coverage", "Assertion-based verification", "DPI-C", "SoC verification", "Ruby", "SketchUp Ruby API"],
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "Stefan cel Mare University of Suceava"}
+    }
+  }
+  </script>
 </head>
 <body>
-
-    <!-- The Modal -->
-    <div id="myModal" class="modal" onclick="closeModal()">
-        <!-- The Close Button -->
-        <span class="close">&times;</span>
-        
-    </div> 
-    
-    <div id="content">
-        <div class="developer">
-            <object type="image/svg+xml" data="./myPhoto.svg">
-                <img src="./myPhoto.png" width="100%" alt="Avatar">
-            </object>
-            <div class="captions">
-                <div class="name">Gabriel Hromei</div>
-                <div class="webDeveloper">Web developer</div>
-                <div class="location">
-                    <a href="https://www.google.ro/maps/dir///@47.9428608,26.4155895,14z">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Dorohoi, Romania
-                    </a>
-                </div>
-                <div class="contact"
-                    onclick="document.getElementById('menu').children[3].click();"
-                    >Contact
-                </div>
-            </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <nav class="tabs" aria-label="Site sections">
+      <a href="./" aria-current="page">Profile</a>
+      <a href="projects.html">Projects</a>
+    </nav>
+    <header class="hero">
+      <div class="hero-top">
+        <p class="eyebrow">Software / Silicon</p>
+        <svg class="trace" width="112" height="20" viewBox="0 0 112 20" fill="none" aria-hidden="true" focusable="false">
+          <path d="M0 10H30L38 2H62L70 10H105" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="108" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="identity">
+        <img class="portrait" src="photo.jpg" alt="Portrait of Gabriel Hromei" width="88" height="88" decoding="async">
+        <div>
+          <h1>Gabriel Hromei</h1>
+          <p class="professional-title">C++ Software Developer <span class="role-separator">|</span> ASIC Design Verification Engineer</p>
         </div>
-        <div id="presentation">
-            <div id="menu" class="menu">
-                <div class="aboutMe justifyLeft"
-                    onclick="changeTab(this);"
-                >About Me</div>
-                <div class="resume"
-                    onclick="changeTab(this);"
-                >Resume</div>
-                <div class="portofolio"
-                    onclick="changeTab(this);"
-                >Portofolio</div>
-                <div class="contact"
-                    onclick="changeTab(this);"
-                >Contact</div>
-            </div>
+      </div>
+      <p class="value">My work bridges software and hardware, focusing on performance, reliability, and engineering precision.</p>
+      <p class="location">Romania <span aria-hidden="true">·</span> EET (UTC+2) / EEST (UTC+3) <span aria-hidden="true">·</span> Remote</p>
+      <nav class="actions" aria-label="Professional links">
+        <a class="button primary" href="https://www.linkedin.com/in/gabrielhromei">LinkedIn</a>
+        <a class="button" href="https://www.linkedin.com/in/gabrielhromei" data-email="label">Email via LinkedIn</a>
+        <a class="button" href="cv/Gabriel-Hromei-CV-Cpp.pdf" download>CV C++ (PDF)</a>
+        <a class="button" href="cv/Gabriel-Hromei-CV-Design-Verification.pdf" download>CV Design Verification (PDF)</a>
+      </nav>
+    </header>
 
-            <div id="aboutMe">
-                <div class="description">
-                    I describe myself as someone who's persistance, a quick learner and 
-                    loves problem solving by using simple and scalable solutions.
-                </div>
-                <div class="title">What I'm doing</div>
-                <div class="article1">
-                    <i class="material-icons">laptop</i>
-                    <!-- <i class="fas fa-laptop-code"></i> -->
-                    <div class="title">Web development</div>
-                    <div class="content">
-                        Able to create beautiful sites by using
-                        <span>HTML</span> -
-                        <span>CSS</span> -
-                        <span>JS</span> -
-                        <span>React</span>
-                    </div>
-                </div>
-                <div class="article2">
-                    <i class="material-icons">email</i>
-                    <!-- <i class="far fa-paper-plane"></i> -->
-                    <div class="title">HTML emails</div>
-                    <div class="content">
-                        Able to create HTML Emails quickly and effective
-                    </div>
-                </div>  
-                <div class="article3">
-                    <i class="material-icons">phone_android</i>
-                    <!-- <i class="fas fa-mobile-alt"></i> -->
-                    <div class="title">Responsive design</div>
-                    <div class="content">
-                        Able to create mobile responsive sites at a professional level
-                    </div>
-                </div>
-                <div class="article4">
-                    <i class="material-icons">support_agent</i>
-                    <!-- <i class="fas fa-headset"></i> -->
-                    <div class="title">Strong support</div>
-                    <div class="content">
-                        Able to communicate ideas in a breaf way
-                    </div>
-                </div>
-                <div class="dummy"></div>
-            </div>
-            <div id="portofolio">
-                <figure class="project0" >
-                    <img onclick="displaySlideshow('project0')" src="./projects/creativeagencyhero.jpg" alt="Creative Agency" style="width:100%"
-                    ><figcaption  onclick="displayDemo('project0')">Demo - HTML - JS - CSS</figcaption>
-                    <iframe onClick="stopPropagation(event)" src="./Portofolio/CreativeAgency/index.html" width="100%" height="100%" style="border:1px solid black;"></iframe>
-                    <div class="slideshow">
-                        <div class="mySlides">
-                            <div class="numberSlide"></div>
-                            <img src="./projects/CreativeAgency.jpg" alt="carusel2">
-                            <div class="captionText"></div>
-                        </div>
-                        <a class="prev" onclick="showSlides(event, -1)">&#10094;</a>
-                        <a class="next" onclick="showSlides(event, 1)">&#10095;</a>
-                    </div>
-                </figure> 
-                <figure class="project1" >
-                    <img onclick="displaySlideshow('project1')" src="./projects/phoneshero.jpg" alt="Phones Agency" style="width:100%"
-                    ><figcaption onclick="displayDemo('project1')">HTML - Bootstrap - CSS</figcaption>
-                    <iframe onClick="stopPropagation(event)" src="./Portofolio/Phones/index.html" width="100%" height="100%" style="border:1px solid black;"></iframe>
-                    <div class="slideshow">
-                        <div class="mySlides">
-                            <div class="numberSlide">1/5</div>
-                            <img src="./projects/phoneshome.jpg" alt="carusel1">
-                            <div class="captionText"></div>
-                        </div>
-                        <div class="mySlides">
-                            <div class="numberSlide">2/5</div>
-                            <img src="./projects/phonesaboutus.jpg" alt="carusel1">
-                            <div class="captionText"></div>
-                        </div>
-                        <div class="mySlides">
-                            <div class="numberSlide">3/5</div>
-                            <img src="./projects/phonesservices.jpg" alt="carusel1">
-                            <div class="captionText"></div>
-                        </div>
-                        <div class="mySlides">
-                            <div class="numberSlide">4/5</div>
-                            <img src="./projects/phonesblog.jpg" alt="carusel1">
-                            <div class="captionText"></div>
-                        </div>
-                        <div class="mySlides">
-                            <div class="numberSlide">5/5</div>
-                            <img src="./projects/phonescontact.jpg" alt="carusel1">
-                            <div class="captionText"></div>
-                        </div>
-
-
-                        <a class="prev" onclick="showSlides(event, -1)">&#10094;</a>
-                        <a class="next" onclick="showSlides(event, 1)">&#10095;</a>
-                    </div>
-                </figure> 
-            </div>
-            <div id="resume">
-                <div class="article1">
-                    <i class="material-icons">school</i>
-                    <!-- <i class="fas fa-graduation-cap"></i> -->
-                    <div class="title">Education</div>
-                    <div class="content">
-                        2009 - 2013 <span>Bachelor’s degree 
-                        Engineer Diploma in Computer Science</span>
-                    </div>
-                </div>
-                <div class="article2">
-                    <i class="material-icons">work</i>
-                    <!-- <i class="fas fa-briefcase"></i> -->
-                    <div class="title">Experience</div>
-                    <div class="content">
-                        
-                        2013 – 2019 <span>Design Verification Engineer</span><br/>
-                        2020 - <span>Web & App Freelancer developer</span>
-                    </div>
-                </div>
-                <div class="article3">
-                    <i class="material-icons">integration_instructions</i>
-                    <!-- <i class="fas fa-code"></i> -->
-                    <div class="title">Knowledge Skills
-                        <!-- Practical Skills -->
-                    </div>
-                    <div class="content">
-                        <span>HTML</span
-                        ><span>CSS</span
-                        ><span>Java Script</span
-                        ><div class="dummy"></div><span>React</span
-                        ><span>SQL</span
-                        ><span>Mongo DB</span>
-                    </div>
-                </div>
-                <div class="article4">
-                    <i class="material-icons">dashboard</i>
-                    <!-- <i class="fas fa-random"></i> -->
-                    <div class="title">Miscellaneous</div>
-                    <div class="content">
-                        <i class="material-icons">directions_bike</i>
-                        <i class="material-icons">pool</i>
-                        <i class="material-icons">local_drink</i>
-                        <i class="material-icons">movie</i>
-                    </div>
-                </div>
-            </div>
-            <div id="contact">
-                <form id="form">
-                    <div class="title">Get In Touch!</div>
-                    <div class="description">
-                        Leave a message below, and I will email you back as soon as I can!
-                        <!-- for alternate contact methods, please use the links at the bottom of the menu on the right
-                        (or top-right if you are on mobile device) -->
-                    </div>
-                    <input type="text" name="name" id="name" placeholder="Full Name">
-                    <input type="email" name="email" id="email" placeholder="Email">
-                    <input type="text" name="subject" id="subject" placeholder="Subject">
-                    <!-- <input type="text" name="phone" id="phone" placeholder="Subject"> -->
-                    <textarea name="message" id="message" cols="30" rows="7" placeholder="Message"></textarea>
-                    <input type="submit" id="submit" value="Send Message" >
-                    <input type="reset" id="reset" value="Reset form">
-                </form>
-            </div>
-            <div class="dummy"></div>
+    <main id="main">
+      <section class="section" aria-labelledby="summary-title">
+        <h2 id="summary-title">Summary</h2>
+        <div class="section-content">
+          <p>C++ Software Developer and ASIC Verification Engineer with over 10 years of experience building scalable software and verifying complex SoCs. For more than 5 years I have built cross-platform SDKs, simulation tools and audio systems in C++17 for telecom and simulation environments, including VoIP SDKs following EUROCAE ED-137 for air traffic control communication. Before that, I spent 6+ years on unit- and SoC-level pre-silicon functional verification for AMD SoCs, using SystemVerilog, UVM and C++.</p>
         </div>
-    </div>
-    <script src="./index.js"></script>
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+      </section>
+
+      <section class="section" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <div class="section-content">
+          <div class="skill-grid">
+            <div class="skill-block">
+              <h3>C++ / Software</h3>
+              <p class="skill-years">C++ 5+ yrs · Qt/QML 4+ yrs · Boost 4+ yrs</p>
+              <dl>
+                <dt>Core</dt>
+                <dd>C++14/17, OOP, multithreading, cross-platform development (Linux, Windows), CMake</dd>
+                <dt>Systems</dt>
+                <dd>VoIP SDKs, SIP, RTP, EUROCAE ED-137, call control, real-time audio, protocol simulation</dd>
+                <dt>Libraries &amp; tools</dt>
+                <dd>Qt/QML, Boost, Boost.Test, PortAudio, libsndfile, mpg123, RapidJSON, wxWidgets, gRPC</dd>
+                <dt>Engines</dt>
+                <dd>Unreal Engine (C++, Blueprints), Unity</dd>
+              </dl>
+            </div>
+            <div class="skill-block">
+              <h3>ASIC / Verification</h3>
+              <p class="skill-years">SystemVerilog 6+ yrs · UVM 6+ yrs</p>
+              <dl>
+                <dt>Methodology</dt>
+                <dd>UVM, constrained-random verification, assertion-based verification (ABV), functional coverage</dd>
+                <dt>Scope</dt>
+                <dd>Unit- and SoC-level pre-silicon verification, test plans, regression debugging, coverage closure</dd>
+                <dt>Integration</dt>
+                <dd>DPI-C, C++ in SystemVerilog testbenches for stimulus, checks and scoreboarding</dd>
+                <dt>EDA tools</dt>
+                <dd>Verdi, DVE, VCS, ModelSim</dd>
+              </dl>
+            </div>
+          </div>
+          <p class="additional"><strong>Also:</strong> Ruby (SketchUp Ruby API), Python, Perl, Git, Perforce, Linux; web stack from freelance work (Next.js, React, TypeScript, MongoDB).</p>
+        </div>
+      </section>
+
+      <section class="section experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <div class="section-content">
+          <article class="entry">
+            <div class="entry-head">
+              <h3>C++ Software Developer</h3>
+              <p class="dates">Jun 2021 - Present</p>
+            </div>
+            <p class="organization">ASSIST Software · Suceava, Romania · Remote</p>
+            <ul>
+              <li>Developed cross-platform VoIP SDKs in C++17 following EUROCAE ED-137/2C for communication between Controller Working Positions (CWP) and Ground Radio Stations (GRS).</li>
+              <li>Implemented call control features: transfer, pickup, hold, intrusion and multi-endpoint conferencing (meet-me, preset, broadcast).</li>
+              <li>Built Qt/QML simulation tools for call scenario emulation on Linux and Windows.</li>
+              <li>Developed a complete Boost.Test unit test suite for SDK components (file parsers, geometry utilities, configuration loaders), integrated with CMake for automated runs on both platforms.</li>
+              <li>Designed a server-based audio player in C++ (PortAudio, libsndfile, mpg123, RapidJSON) with a wxWidgets demo GUI and HTTP endpoints.</li>
+              <li>Integrated Unity scenes into a Qt GUI through gRPC and built Unreal Engine gameplay systems (armor, health, robot dismemberment).</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head">
+              <h3>Full Stack Developer (Freelance)</h3>
+              <p class="dates">Mar 2021 - Jun 2021</p>
+            </div>
+            <p class="organization">Penflo Group · Iași, Romania · Remote</p>
+            <ul>
+              <li>Built e-commerce forms and calculators for animal nutrition planning with Next.js, React and TypeScript.</li>
+              <li>Implemented modular UI components with SCSS and Ant Design, integrated REST APIs and MongoDB.</li>
+            </ul>
+          </article>
+
+          <article class="entry verification-entry">
+            <p class="print-only continuation">Experience (continued)</p>
+            <div class="entry-head">
+              <h3>ASIC Design Verification Engineer</h3>
+              <p class="dates">Aug 2013 - Nov 2019</p>
+            </div>
+            <p class="organization">Silicon Service SRL · AMD contractor · Iași, Romania</p>
+            <ul>
+              <li>Executed unit- and SoC-level pre-silicon functional verification for AMD SoCs using SystemVerilog, UVM and C++.</li>
+              <li>Designed and debugged constrained-random testbenches, assertion-based checks (ABV) and functional coverage models.</li>
+              <li>Integrated C++ routines into SystemVerilog testbenches via DPI-C for stimulus, scoreboarding and runtime analysis.</li>
+              <li>Developed test plans and verification sequences aligned with project goals and RTL specifications.</li>
+              <li>Investigated and resolved regression failures with Verdi and DVE, root-causing signal-level issues across multiple IP blocks.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="section-content">
+          <p><strong>Starforge</strong>: seven published SketchUp extensions built in my own time (Ruby, SketchUp Ruby API, HTML/CSS/JavaScript UIs). <a href="projects.html">See all projects</a></p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="section-content">
+          <article class="entry degree">
+            <div class="entry-head">
+              <h3>Master's in Computer Science</h3>
+              <p class="dates">2014 - 2016</p>
+            </div>
+            <p class="organization">“Stefan cel Mare” University of Suceava · Dissertation defended in 2026</p>
+          </article>
+          <article class="entry degree">
+            <div class="entry-head">
+              <h3>Bachelor of Engineering in Computer Science</h3>
+              <p class="dates">2009 - 2013</p>
+            </div>
+            <p class="organization">“Stefan cel Mare” University of Suceava</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="languages-title">
+        <h2 id="languages-title">Languages</h2>
+        <div class="section-content">
+          <dl class="languages">
+            <div><dt>English</dt><dd>B2 (Upper-Intermediate)</dd></div>
+            <div><dt>Romanian</dt><dd>Native</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <div class="section-content">
+          <p>For remote engineering roles or contract opportunities, please get in touch.</p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/gabrielhromei" class="linkedin-contact">LinkedIn profile</a>
+            <a href="https://www.linkedin.com/in/gabrielhromei" data-email="address">Email via LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Gabriel Hromei</span>
+      <span>Software engineering / Design verification</span>
+      <a href="https://gabrielh90.github.io/" class="print-only print-url">gabrielh90.github.io</a>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      const parts = ["gabriel.hromei", "gmail.com"];
+      const email = parts.join("@");
+      document.querySelectorAll("[data-email]").forEach(link => {
+        link.href = "mailto:" + email;
+        link.textContent = link.dataset.email === "address" ? email : "Email";
+      });
+    })();
+  </script>
 </body>
 </html>
